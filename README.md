@@ -164,6 +164,7 @@ ___
 - [Moment.js](https://momentjs.com/) - Parse, validate, manipulate, and display dates and times
 - [Swiper](http://idangero.us/swiper) - Modern mobile touch slider with hardware accelerated transitions and amazing native behavior
 - [Waypoints](http://imakewebthings.com/waypoints/) - Trigger a function when you scroll to an element
+- [JSON Viewer](https://neocortexai.in/json-viewer) - Privacy-first Chrome extension to format, validate, search, and tree-view JSON API responses locally in the browser.
 
 ### PHP
 
