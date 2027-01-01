@@ -37,6 +37,7 @@ ___
 - [JavaScript Advanced Tutorial by HTML Dog](http://htmldog.com/guides/javascript/advanced/) - Advanced JS tutorial
 - [Intro to Computer Science in JavaScript](https://codehs.com/info/curriculum/introjs)- Use the curriculum structure to guide your own learning
 - [Codepip](https://codepip.com/)- A collection of free games to learn coding concepts. Definitely a must try if you love games and code!
+- [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs (plus free GitHub changelog generator at https://feedvote.app/tools/github-changelog-generator).
 ### Paid
 
 - [Egghead.io](https://egghead.io/)- A Mix of free and paid courses for Front End Frameworks and Javascript.
